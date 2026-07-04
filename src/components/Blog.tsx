@@ -25,7 +25,7 @@ export const Blog = () => {
     <section id="blog" className="relative overflow-hidden bg-secondary/40">
       <div className="container mx-auto">
         <h2 className="mb-12">
-          <span className="text-retro-cyan">06.</span> Blog
+          <span className="text-retro-cyan">07.</span> Blog
         </h2>
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

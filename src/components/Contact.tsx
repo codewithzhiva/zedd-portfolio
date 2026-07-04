@@ -30,7 +30,7 @@ export const Contact = () => {
     <section id="contact" className="relative overflow-hidden">
       <div className="container mx-auto">
         <h2 className="mb-12">
-          <span className="text-retro-cyan">05.</span> Contact
+          <span className="text-retro-cyan">06.</span> Contact
         </h2>
         
         <div className="retro-container">

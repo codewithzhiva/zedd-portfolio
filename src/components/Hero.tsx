@@ -25,8 +25,16 @@ export const Hero = () => {
             </div>
           </div>
           
-          <p className="text-xl md:text-2xl mb-8 text-muted-foreground font-light max-w-2xl">
+          <p className="text-xl md:text-2xl mb-4 text-muted-foreground font-light max-w-2xl">
             Turning ideas into scalable web applications.
+          </p>
+
+          <p className="font-mono text-sm text-muted-foreground mb-8">
+            {'// recently: '}
+            <span className="text-retro-green">~$370K</span>
+            {' in AWS savings · '}
+            <span className="text-retro-cyan">143</span>
+            {' PRs merged in FY26'}
           </p>
           
           <div className="flex flex-wrap gap-4">

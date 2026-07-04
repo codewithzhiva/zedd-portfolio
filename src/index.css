@@ -178,6 +178,24 @@
   }
 }
 
+/* Light-mode accent remap: the retro palette is tuned for dark backgrounds,
+   so darken accents when the dark class is absent to keep text readable. */
+:root:not(.dark) .text-retro-green {
+  color: #15803d;
+}
+:root:not(.dark) .text-retro-cyan {
+  color: #0e7490;
+}
+:root:not(.dark) .text-retro-purple {
+  color: #7e22ce;
+}
+:root:not(.dark) .text-retro-yellow {
+  color: #a16207;
+}
+:root:not(.dark) .border-retro-green\/40 {
+  border-color: rgb(21 128 61 / 0.4);
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 8px;

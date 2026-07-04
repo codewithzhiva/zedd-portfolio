@@ -22,7 +22,7 @@ export const TechStack = () => {
     <section id="tech" className="relative overflow-hidden bg-secondary/40">
       <div className="container mx-auto">
         <h2 className="mb-12">
-          <span className="text-retro-cyan">02.</span> Tech Stack
+          <span className="text-retro-cyan">03.</span> Tech Stack
         </h2>
         
         <div className="retro-container">

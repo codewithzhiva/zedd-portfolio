@@ -12,6 +12,7 @@ interface NavItem {
 
 const navItems: NavItem[] = [
   { label: "About", target: "about" },
+  { label: "Impact", target: "impact" },
   { label: "Tech", target: "tech" },
   { label: "Projects", target: "projects" },
   { label: "Experience", target: "experience" },

@@ -92,7 +92,7 @@ export const Projects = () => {
     <section id="projects" className="relative overflow-hidden">
       <div className="container mx-auto">
         <h2 className="mb-12">
-          <span className="text-retro-cyan">03.</span> Projects
+          <span className="text-retro-cyan">04.</span> Projects
         </h2>
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

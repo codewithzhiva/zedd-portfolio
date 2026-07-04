@@ -3,6 +3,7 @@ import { useEffect } from "react";
 import { NavBar } from "@/components/NavBar";
 import { Hero } from "@/components/Hero";
 import { About } from "@/components/About";
+import { Impact } from "@/components/Impact";
 import { TechStack } from "@/components/TechStack";
 import { Projects } from "@/components/Projects";
 import { Experience } from "@/components/Experience";
@@ -28,6 +29,7 @@ const Index = () => {
       <main>
         <Hero />
         <About />
+        <Impact />
         <TechStack />
         <Projects />
         <Experience />

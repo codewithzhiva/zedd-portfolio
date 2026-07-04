@@ -18,11 +18,11 @@ export const About = () => {
               </p>
               
               <p className="leading-relaxed">
-                Full Stack Engineer with 4+ years of experience building scalable, high-performance backend systems and modern web applications. Deep expertise in Node.js, TypeScript, REST/GraphQL APIs, microservices architecture, and AWS cloud infrastructure.
+                Full Stack Engineer with 5+ years of experience building scalable, high-performance backend systems and modern web applications. Deep expertise in Node.js, TypeScript, REST/GraphQL APIs, microservices architecture, and AWS cloud infrastructure.
               </p>
 
               <p className="leading-relaxed">
-                Proven track record at Nike and Anko delivering production-grade distributed systems with strong reliability, observability, and engineering discipline — from EKS cluster migrations to event-driven Kafka pipelines and serverless AWS deployments.
+                Proven track record at Nike and Anko — ~$370K in annualised AWS savings, an OpenSearch Serverless migration led end-to-end, and production-grade distributed systems spanning EKS, Kafka pipelines, and serverless AWS.
               </p>
 
               <p className="leading-relaxed">
