@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Kept off GitHub: outreach notes, and early samples that name employers
+private
+design-samples

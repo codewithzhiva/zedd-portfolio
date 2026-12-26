@@ -1,0 +1,4 @@
+.demo-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0 24px; padding: 4px max(4vw, 18px); background: #1a1026; color: #fff; font-size: 15px; line-height: 1.35; }
+.demo-bar p { margin: 0; padding: 6px 0; }
+.demo-bar a { color: #ffd27a; font-weight: 600; padding: 8px 0; }
+.demo-bar a:focus-visible { outline: 3px solid #ffd27a; outline-offset: 2px; }
